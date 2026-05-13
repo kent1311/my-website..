@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Штучний Інтелект у Майбутньому</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#050816;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* MENU */
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    padding:20px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#00e5ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:#00e5ff;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 20px 50px;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:900px;
+    animation:fade 2s;
+}
+
+.hero h1{
+    font-size:70px;
+    margin-bottom:25px;
+    color:#00e5ff;
+    text-shadow:0 0 20px #00e5ff;
+}
+
+.hero p{
+    font-size:24px;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:40px;
+    padding:18px 40px;
+    background:#00e5ff;
+    color:black;
+    font-weight:bold;
+    border-radius:50px;
+    text-decoration:none;
+    transition:0.4s;
+    font-size:20px;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+    background:white;
+    box-shadow:0 0 25px #00e5ff;
+}
+
+/* SECTION */
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:60px;
+    color:#00e5ff;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:25px;
+    padding:35px;
+    transition:0.4s;
+    backdrop-filter:blur(8px);
+}
+
+.card:hover{
+    transform:translateY(-15px);
+    box-shadow:0 0 25px #00e5ff;
+}
+
+.card h3{
+    color:#00e5ff;
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.card p{
+    line-height:1.8;
+    font-size:18px;
+}
+
+/* VIDEO */
+
+.video-box{
+    display:flex;
+    justify-content:center;
+}
+
+iframe{
+    width:1000px;
+    max-width:100%;
+    height:550px;
+    border:none;
+    border-radius:25px;
+    box-shadow:0 0 30px #00e5ff;
+}
+
+/* FACTS */
+
+.facts{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    margin-top:40px;
+}
+
+.fact{
+    background:#0f172a;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.fact:hover{
+    transform:scale(1.05);
+    background:#111c34;
+}
+
+.fact h2{
+    color:#00e5ff;
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:40px;
+    margin-top:40px;
+}
+
+footer h2{
+    color:#00e5ff;
+    margin-bottom:15px;
+}
+
+/* ANIMATION */
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:45px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .section-title{
+        font-size:38px;
+    }
+
+    iframe{
+        height:300px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+
+<nav>
+
+<div class="logo">AI FUTURE</div>
+
+<ul>
+<li><a href="#about">Про ШІ</a></li>
+<li><a href="#advantages">Переваги</a></li>
+<li><a href="#disadvantages">Недоліки</a></li>
+<li><a href="#video">Відео</a></li>
+<li><a href="#facts">Факти</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+
+<div class="hero-content">
+
+<h1>ШТУЧНИЙ ІНТЕЛЕКТ У МАЙБУТНЬОМУ</h1>
+
+<p>
+Штучний інтелект — одна з найважливіших технологій сучасності.
+AI вже використовується у медицині, освіті, транспорті,
+відеоіграх та робототехніці.
+У майбутньому ця технологія змінить життя людства ще більше.
+</p>
+
+<a href="#about" class="btn">Дізнатися більше</a>
+
+</div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">Що таке штучний інтелект?</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>🤖 Роботи</h3>
+<p>
+Роботи з AI можуть виконувати складні завдання,
+допомагати людям на виробництві та навіть працювати у лікарнях.
+</p>
+</div>
+
+<div class="card">
+<h3>💻 Технології</h3>
+<p>
+AI використовується у смартфонах,
+соціальних мережах, пошукових системах та комп'ютерних програмах.
+</p>
+</div>
+
+<div class="card">
+<h3>🚗 Майбутнє транспорту</h3>
+<p>
+Безпілотні автомобілі можуть зробити дороги
+безпечнішими та зменшити кількість аварій.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ADVANTAGES -->
+
+<section id="advantages">
+
+<h2 class="section-title">Переваги ШІ</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>⚡ Швидкість роботи</h3>
+<p>
+Штучний інтелект може обробляти величезну
+кількість інформації за декілька секунд.
+</p>
+</div>
+
+<div class="card">
+<h3>📚 Освіта</h3>
+<p>
+AI допомагає учням навчатися,
+знаходити інформацію та покращувати знання.
+</p>
+</div>
+
+<div class="card">
+<h3>🏥 Медицина</h3>
+<p>
+Технології AI допомагають лікарям
+швидше знаходити хвороби та лікувати людей.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- DISADVANTAGES -->
+
+<section id="disadvantages">
+
+<h2 class="section-title">Недоліки ШІ</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>❗ Безробіття</h3>
+<p>
+Через автоматизацію деякі професії
+можуть зникнути у майбутньому.
+</p>
+</div>
+
+<div class="card">
+<h3>🔒 Безпека даних</h3>
+<p>
+AI може використовувати особисту
+інформацію людей та створювати ризики.
+</p>
+</div>
+
+<div class="card">
+<h3>⚠️ Залежність</h3>
+<p>
+Люди можуть занадто сильно
+залежати від сучасних технологій.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- VIDEO -->
+
+<section id="video">
+
+<h2 class="section-title">Відео про штучний інтелект</h2>
+
+<div class="video-box">
+
+<iframe
+src="https://www.youtube.com/embed/2ePf9rue1Ao"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+<!-- FACTS -->
+
+<section id="facts">
+
+<h2 class="section-title">Цікаві факти</h2>
+
+<div class="facts">
+
+<div class="fact">
+<h2>1956</h2>
+<p>Саме тоді з'явився термін "Artificial Intelligence".</p>
+</div>
+
+<div class="fact">
+<h2>24/7</h2>
+<p>AI може працювати без відпочинку цілодобово.</p>
+</div>
+
+<div class="fact">
+<h2>90%</h2>
+<p>Багато сучасних сервісів уже використовують AI.</p>
+</div>
+
+<div class="fact">
+<h2>∞</h2>
+<p>Технології штучного інтелекту продовжують швидко розвиватися.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>Проєкт виконав: Панібратець Данил</h2>
+
+<p>
+Тема дослідницького проєкту:
+"Штучний інтелект у майбутньому"
+</p>
+
+<br>
+
+<p>
+Сайт створений у Notepad++
+</p>
+
+</footer>
+
+</body>
+</html>
